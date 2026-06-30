@@ -1,0 +1,22 @@
+manifest_version: "1"
+name: "wimm"
+description: "Personal finance for AI agents — onboard via OAuth, import bank/exchange statements, add, categorize, budget, and report on money."
+category: "finance"
+source: "https://wimm.my/docs/mcp"
+
+transport:
+  type: http
+  url: "https://wimm.my/api/mcp"
+
+auth:
+  type: oauth
+
+tools:
+  default_enabled:
+    - get_accounts
+    - get_balances
+    - list_transactions
+    - get_categories
+    - get_budget
+    - get_budget_status
+    - spending_by_category
